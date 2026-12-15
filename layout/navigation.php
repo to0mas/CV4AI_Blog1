@@ -1,5 +1,8 @@
 <?php
-session_start();
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
 ?>
 <div class="container">
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
